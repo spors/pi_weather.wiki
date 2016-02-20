@@ -1,10 +1,10 @@
 # Weather Station
 
-This Wiki describes a weather station build using
+This Wiki describes the implementation of an internet weather station using
 
 * [Raspberry Pi 2](https://www.raspberrypi.org/products/raspberry-pi-2-model-b/)
-* [weewx](http://www.weewx.com/)
-* Custom sensors
+* The [WeeWx](http://www.weewx.com/) weather station software
+* Custom sensors for windspeed, wind direction, temperature, pressure
 
 ## Sensors
 
