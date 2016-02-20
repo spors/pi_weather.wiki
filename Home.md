@@ -8,7 +8,7 @@ This Wiki describes the implementation of an internet weather station using
 
 ## Sensors
 
-* [froggit Cup Anemometer](http://www.froggit.de/product_info.php/info/p138_ersatz-windgeschwindigkeitssensor-fuer-wh1080.html)
-* [froggit Wind Vane](http://www.froggit.de/product_info.php/info/p139_ersatz-windrichtungssensor-fuer-wh1080.html)
-* [DS18B20](https://www.maximintegrated.com/en/products/analog/sensors-and-sensor-interface/DS18B20.html) Temperature Sensor
-* 
+* [froggit cup anemometer](http://www.froggit.de/product_info.php/info/p138_ersatz-windgeschwindigkeitssensor-fuer-wh1080.html)
+* [froggit wind vane](http://www.froggit.de/product_info.php/info/p139_ersatz-windrichtungssensor-fuer-wh1080.html)
+* [DS18B20](https://www.maximintegrated.com/en/products/analog/sensors-and-sensor-interface/DS18B20.html) temperature sensor for water temperature
+* [adafruit BMP180](https://www.adafruit.com/products/1603) barometric pressure/temperature sensor
