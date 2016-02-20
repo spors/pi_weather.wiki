@@ -13,3 +13,4 @@ This Wiki describes the implementation of an internet weather station using
 * [DS18B20](https://www.maximintegrated.com/en/products/analog/sensors-and-sensor-interface/DS18B20.html) temperature sensor for water temperature
 * [adafruit BMP180](https://www.adafruit.com/products/1603) barometric pressure/temperature sensor
 
+![](20160220_125355.jpg)
