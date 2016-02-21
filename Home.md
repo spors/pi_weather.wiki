@@ -8,12 +8,12 @@ This Wiki describes the implementation of an internet weather station using
 
 The measurements from the seonsors are collected by a python script and written in a file. The measurements are the read by the fileparse device driver of weewx. This driver is located under `extensions/fileparse` and has to be copied to the user extensions directory of weewx. The device section in `weewx.conf` has to be configured as
 
-'''
+```
 [FileParse]
     poll_interval = 2.5          # number of seconds
     path = /home/pi/wxdata.txt   # location of data file
     driver = user.fileparse
-'''
+```
 
 ## Sensors
 
