@@ -6,7 +6,7 @@ This Wiki describes the implementation of an internet weather station using
 * The [WeeWx](http://www.weewx.com/) weather station software
 * Custom sensors for windspeed, wind direction, temperature, pressure
 
-The measurements from the sensors are collected by a python script and written into a file as parameter/value pairs. The measurements are then read by the fileparse device driver of weewx. This driver is located under `extensions/fileparse` and has to be copied to the user extensions directory of weewx. The device section in `weewx.conf` may be configured as
+The measurements from the sensors are collected by a python script and written into a file as parameter/value pairs. The measurements are then read by the fileparse device driver of weewx. This driver is located under `extensions/fileparse` and has to be copied to the user extensions directory of weewx. The device section in `weewx.conf` should look like
 
 ```
 [FileParse]
