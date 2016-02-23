@@ -32,6 +32,15 @@ The measurements from the sensors are collected by a python script and written i
 
 * [adafruit BMP180](https://www.adafruit.com/products/1603) barometric pressure/temperature sensor
 
-## First Setup
+## Live Reporting
+
+I wanted to have the possibility of a "live" weather display. As a first proof of concept this has been realized by feeding the sensor data to the steel series gauges via websockets using the following ingredients
+
+* a websocket server written in Python which parses the data file and sends JSON messages to the client
+* a HTML5 client using the [HTML5 Canvas port of the SteelSeries component library](https://github.com/HanSolo/SteelSeries-Canvas)
+
+
+## Impressions 
+### First Setup
 
 ![](https://raw.githubusercontent.com/wiki/spors/pi_weather/20160220_125355.jpg)
