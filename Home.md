@@ -34,7 +34,7 @@ The measurements from the sensors are collected by a python script and written i
 
 ## Live Reporting
 
-I wanted to explore the possibility of a "live" weather display. As first proof of concept has been realized by feeding the sensor data to the [steel series gauges](https://kenai.com/projects/steelseries) via websockets/JSON using the following components
+I wanted to explore the possibility of a "live" weather display. A first proof of concept has been realized by feeding the sensor data to the [steel series gauges](https://kenai.com/projects/steelseries) via websockets/JSON using the following components
 
 * a websocket server written in Python which regularly parses the data file and sends JSON messages to the client
 * a HTML5 client using the [HTML5 Canvas port of the SteelSeries component library](https://github.com/HanSolo/SteelSeries-Canvas) displaying the data "live"
