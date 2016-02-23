@@ -34,10 +34,10 @@ The measurements from the sensors are collected by a python script and written i
 
 ## Live Reporting
 
-I wanted to have the possibility of a "live" weather display. As a first proof of concept this has been realized by feeding the sensor data to the steel series gauges via websockets using the following ingredients
+I wanted to explore the possibility of a "live" weather display. As a first proof of concept this has been realized by feeding the sensor data to the steel series gauges via websockets using the following components
 
 * a websocket server written in Python which parses the data file and sends JSON messages to the client
-* a HTML5 client using the [HTML5 Canvas port of the SteelSeries component library](https://github.com/HanSolo/SteelSeries-Canvas)
+* a HTML5 client using the [HTML5 Canvas port of the SteelSeries component library](https://github.com/HanSolo/SteelSeries-Canvas) displaying the data
 
 
 ## Impressions 
