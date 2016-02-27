@@ -44,3 +44,4 @@ I wanted to explore the possibility of a "live" weather display. A first proof o
 ### First Setup
 
 ![](https://raw.githubusercontent.com/wiki/spors/pi_weather/20160220_125355.jpg)
+![](https://raw.githubusercontent.com/wiki/spors/pi_weather/20160227_135113.jpg)
