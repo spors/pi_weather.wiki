@@ -43,11 +43,11 @@ The installation instructions base on Rasbian Jessie (May 2016)
 
 3. Install the Python module for the BMP180 pressure/temperature sensor. So far the module is not Python 3 ready. However, [pull request #8](https://github.com/adafruit/Adafruit_Python_BMP/pull/8) contains the required changes and has to be applied for proper operation.
 
-
-    * `git clone https://github.com/adafruit/Adafruit_Python_BMP.git`
-    * `cd Adafruit_Python_BMP`
-    * `git fetch https://github.com/campenberger/Adafruit_Python_BMP 2015-08-09-type_conversions`
-    * `sudo python setup.py install`
+    ```git clone https://github.com/adafruit/Adafruit_Python_BMP.git
+       cd Adafruit_Python_BMP
+       git fetch https://github.com/campenberger/Adafruit_Python_BMP 2015-08-09-type_conversions
+       sudo python3 setup.py install
+    ```
 
 4. Download and install [weewx](http://www.weewx.com/). Instructions can be found [here](http://www.weewx.com/docs/debian.htm)
 
