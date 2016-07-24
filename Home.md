@@ -68,11 +68,21 @@ sudo python3 sensord.py
 ```
 
 
-### weewx Configuration
+### Configuration of weewx
 
-This fileparse driver is located under `extensions/fileparse` and has to be copied to the user extensions directory of weewx. The device section in `weewx.conf` should look like
+The measurements are read by the fileparse device driver of weewx. This driver is located under `/usr/share/weewx/extensions/fileparse` and has to be copied to the user extensions directory of weewx
 
 ```
+cd /usr/share/weewx/extensions/fileparse
+cp /bin/user/fileparse.py ../../user
+```
+
+
+The configuration file `/etc/weewx/weewx.conf` should look like
+
+```
+station_type = FileParse
+
 [FileParse]
     poll_interval = 2.5          # number of seconds
     path = /home/pi/wxdata.txt   # location of data file
