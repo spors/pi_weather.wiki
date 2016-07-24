@@ -6,16 +6,8 @@ This Wiki describes the implementation of an internet weather station using
 * The [WeeWx](http://www.weewx.com/) weather station software
 * Custom sensors for windspeed, wind direction, temperature, pressure
 
-The measurements from the sensors are collected by a python script and written into a file as parameter/value pairs. The measurements are then read by the fileparse device driver of weewx. This driver is located under `extensions/fileparse` and has to be copied to the user extensions directory of weewx. The device section in `weewx.conf` should look like
 
-```
-[FileParse]
-    poll_interval = 2.5          # number of seconds
-    path = /home/pi/wxdata.txt   # location of data file
-    driver = user.fileparse
-```
-
-## Sensors
+## Hardware
 
 ### Windspeed
 * [froggit cup anemometer](http://www.froggit.de/product_info.php/info/p138_ersatz-windgeschwindigkeitssensor-fuer-wh1080.html)
@@ -31,6 +23,57 @@ The measurements from the sensors are collected by a python script and written i
 ### Pressure/Temperature
 
 * [adafruit BMP180](https://www.adafruit.com/products/1603) barometric pressure/temperature sensor
+
+
+## Software
+
+### Basic Operation
+
+The measurements from the sensors are collected by a Python script and written into a file as parameter/value pairs. The measurements are then read by the fileparse device driver of weewx. At the current state weewx runs under Python 2 and the sensor daemon under Python 3.
+
+
+### Installation
+
+The installation instructions base on Rasbian Jessie (May 2016)
+
+
+1. Activate the following features using `raspi-config` ->  ‚Advanced Options‘: SPI, I2C, 1-Wire, GPIO Server
+
+2. Install SPI modules for Python 3: `sudo pip3 install spidev`
+
+3. Install the Python module for the BMP180 pressure/temperature sensor. So far the module is not Python 3 ready. However, [pull request #8](https://github.com/adafruit/Adafruit_Python_BMP/pull/8) contains the required changes and has to be applied for proper operation.
+
+
+    * `git clone https://github.com/adafruit/Adafruit_Python_BMP.git`
+    * `cd Adafruit_Python_BMP`
+    * `git fetch https://github.com/campenberger/Adafruit_Python_BMP 2015-08-09-type_conversions`
+    * `sudo python setup.py install`
+
+4. Download and install [weewx](http://www.weewx.com/). Instructions can be found [here](http://www.weewx.com/docs/debian.htm)
+
+5. Optional install of apache2 `sudo apt-get install apache2`
+
+6. Clone the pi_weather repository `git clone https://github.com/spors/pi_weather`
+
+If everything went well you should be able to start the sensor deamon
+
+```
+cd pi_weather
+sudo python3 sensord.py
+```
+
+
+### weewx Configuration
+
+This fileparse driver is located under `extensions/fileparse` and has to be copied to the user extensions directory of weewx. The device section in `weewx.conf` should look like
+
+```
+[FileParse]
+    poll_interval = 2.5          # number of seconds
+    path = /home/pi/wxdata.txt   # location of data file
+    driver = user.fileparse
+```
+
 
 ## Live Reporting
 
