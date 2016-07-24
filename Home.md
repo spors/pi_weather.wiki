@@ -24,6 +24,12 @@ This Wiki describes the implementation of an internet weather station using
 
 * [adafruit BMP180](https://www.adafruit.com/products/1603) barometric pressure/temperature sensor
 
+### Schematic
+
+![](https://raw.githubusercontent.com/wiki/spors/pi_weather/schematic.jpg)
+
+[High-resolution PDF](https://raw.githubusercontent.com/wiki/spors/pi_weather/schematic.pdf)
+
 
 ## Software
 
